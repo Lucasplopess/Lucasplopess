@@ -27,16 +27,6 @@ Estagiário de TI no Rio de Janeiro, cursando **Análise e Desenvolvimento de Si
 - 🎮 **[portalDosGames](https://github.com/Lucasplopess/portalDosGames)** — portal de games em HTML
 - 🎓 **[Estudos-Faculdade](https://github.com/Lucasplopess/Estudos-Faculdade)** — exercícios e projetos da faculdade em Java
 
-## 📊 GitHub em números
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Lucasplopess&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucasplopess&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"/>
-
-</div>
-
 ## 📫 Contato
 
 <div align="center">
