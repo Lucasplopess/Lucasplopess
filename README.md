@@ -6,7 +6,7 @@
 
 </div>
 
-Estagiário de TI no Rio de Janeiro, cursando **Análise e Desenvolvimento de Sistemas na Estácio** e Técnico em Desenvolvimento de Sistemas pela UniCesumar. No dia a dia trabalho com levantamento de requisitos, fluxogramas de processos, testes de funcionalidades, registro de bugs e suporte a usuários.
+Estagiário de TI no Rio de Janeiro, cursando **Análise e Desenvolvimento de Sistemas na Estácio** e formado como **Técnico em Desenvolvimento de Sistemas pela UniCesumar**. No dia a dia trabalho com levantamento de requisitos, fluxogramas de processos, testes de funcionalidades, registro de bugs e suporte a usuários.
 
 ## 🛠️ Tecnologias
 
